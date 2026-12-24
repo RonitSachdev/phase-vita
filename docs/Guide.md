@@ -39,7 +39,7 @@ The controls change with the screen. The footer shows shortcuts. Toggle it in **
 
 ## Save and export
 
-Wait for **Saved** before leaving. Use **Select → Projects** to create and switch projects. **Select → Export mix** writes a stereo WAV to `ux0:data/PHASE-Public/Exports/`. An exported mix plays as audio. You need the project to edit the takes.
+Wait for **Saved** before leaving. Use **Select → Projects** to create and switch projects. **Select → Export mix** writes a 48 kHz, 16-bit mono WAV to `ux0:data/PHASE-Public/Exports/`. An exported mix plays as audio. You need the project to edit the takes.
 
 Close PHASE before copying saves. Back up the entire `ux0:data/PHASE-Public/` directory, including Sessions and settings, and keep the matching VPK. To restore, copy the current folder somewhere safe first, then restore the matching backup with the app closed. Avoid mixing projects from other editions.
 
