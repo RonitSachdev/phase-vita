@@ -43,4 +43,4 @@ Wait for **Saved** before leaving. Use **Select → Projects** to create and swi
 
 Close PHASE before copying saves. Back up the entire `ux0:data/PHASE-Public/` directory, including Sessions and settings, and keep the matching VPK. To restore, copy the current folder somewhere safe first, then restore the matching backup with the app closed. Avoid mixing projects from other editions.
 
-[Credits](Credits.md) · [License](../LICENSE.txt)
+[Continue to recording, editing and mixing](Playing.md) · [Illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Guide.pdf) · [Credits](Credits.md) · [License](../LICENSE.txt)

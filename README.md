@@ -1,8 +1,12 @@
+![PHASE. Five tracks. One handheld.](art/cover.png)
+
 # PHASE for PlayStation Vita
 
 Turn your Vita into a five-track loop station. Hold **R** to record a sound, release to hear it repeat, then play a piano part over it or make a beat from your own samples. Record, edit and export on the handheld. Everything runs offline.
 
-**[Download PHASE 0.33 beta](https://github.com/RonitSachdev/phase-vita/releases/tag/v0.33-beta)** · [Install and record your first loop](docs/Guide.md) · [Report a problem](https://github.com/RonitSachdev/phase-vita/issues/new)
+**[Download the VPK](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-0.33-beta.vpk)** · [Watch the 15-second demo](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Night-Bus.mp4) · [Get the illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Guide.pdf)
+
+[Install and record](docs/Guide.md) · [Edit and mix](docs/Playing.md) · [Release notes and checksum](https://github.com/RonitSachdev/phase-vita/releases/tag/v0.33-beta) · [Report a problem](https://github.com/RonitSachdev/phase-vita/issues/new)
 
 ![Five tracks playing in the Night Bus demo](screens/deck.png)
 
@@ -31,7 +35,7 @@ This is a beta. Host tests passed. Hardware testing of this public build is pend
 
 ## About this release
 
-This repository contains documentation and public downloads. Application source is private. The screen captures come from the native interface rendered on a Mac at 960 × 544.
+This repository contains documentation and public downloads. Application source is private. The screens and Night Bus clip show the native interface rendered on a Mac at 960 × 544. The clip uses the bundled demo and adds one part at a time.
 
 © 2026 Ronit Sachdev. [All rights reserved](LICENSE.txt) · [Third-party credits](docs/Credits.md)
 
