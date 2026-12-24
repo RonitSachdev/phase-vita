@@ -1,8 +1,8 @@
-![PHASE. Five tracks. One handheld.](art/cover.png)
+![PHASE for PS Vita. Five-track looper with a sampler and 28 instruments.](art/cover.png)
 
 # PHASE for PlayStation Vita
 
-Turn your Vita into a five-track loop station. Hold **R** to record a sound, release to hear it repeat, then play a piano part over it or make a beat from your own samples. Record, edit and export on the handheld. Everything runs offline.
+PHASE is a five-track audio looper for PS Vita with a sampler and 28 instruments. Record through the Vita mic, overdub a part on the touchscreen, or slice a recording into drum pads. You can edit each take, add effects and export the mix as a WAV. Everything runs offline.
 
 **[Download the VPK](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-0.33-beta.vpk)** · [Watch the 15-second demo](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Night-Bus.mp4) · [Get the illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Guide.pdf)
 
