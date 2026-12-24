@@ -1,0 +1,38 @@
+PHASE for PlayStation Vita
+Copyright © 2026 Ronit Sachdev. All rights reserved.
+
+Personal use
+
+Ronit Sachdev grants you a limited, personal, non-exclusive, non-transferable
+license to install and run the official PHASE binary on devices you own or
+control and to keep a backup for that purpose. This grant is free of charge.
+The application is licensed to you. Ownership stays with the rights holders.
+
+Your music
+
+You keep your rights in your original performances and recordings. You may
+publish and sell finished music made with PHASE. You are responsible for
+having permission to use any material you import or record. No ownership
+of PHASE or its individual assets transfers with a recording.
+
+Sharing and restrictions
+
+Share the official release link. Unless you have prior written permission
+from Ronit Sachdev, you may not redistribute, mirror, sell, rent, sublicense,
+repackage, modify, port or rebrand the software or its proprietary assets,
+extract those assets for separate distribution, remove rights notices or
+present PHASE as your own work. This includes the application artwork,
+documentation and branding. No source code license is granted.
+
+These restrictions do not limit rights that applicable law makes mandatory,
+rights expressly granted under a hosting service's terms, or rights granted
+by the original licenses of third-party components. The included third-party
+notices and sound credits apply to their respective materials.
+
+Beta software
+
+PHASE is provided as is, without warranties to the extent permitted by law.
+Back up your projects. To the extent permitted by law, the author is not
+liable for lost data or other damages arising from use of the software.
+
+For permission or support, visit https://github.com/RonitSachdev/phase-vita
