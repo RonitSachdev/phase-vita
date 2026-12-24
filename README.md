@@ -4,7 +4,7 @@
 
 PHASE is a five-track audio looper for PS Vita with a sampler and 28 instruments. Record through the Vita mic, overdub a part on the touchscreen, or slice a recording into drum pads. You can edit each take, add effects and export the mix as a WAV. Everything runs offline.
 
-**[Download the VPK](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-0.33-beta.vpk)** · [Watch the 15-second demo](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Night-Bus.mp4) · [Get the illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Guide.pdf)
+**[Download on itch.io](https://poppy45.itch.io/phase-vita)** · **[Direct VPK](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-0.33-beta.vpk)** · [Watch the 15-second demo](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Night-Bus.mp4) · [Get the illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Guide.pdf)
 
 [Install and record](docs/Guide.md) · [Edit and mix](docs/Playing.md) · [Release notes and checksum](https://github.com/RonitSachdev/phase-vita/releases/tag/v0.33-beta) · [Report a problem](https://github.com/RonitSachdev/phase-vita/issues/new)
 
