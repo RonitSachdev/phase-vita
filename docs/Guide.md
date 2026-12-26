@@ -1,10 +1,12 @@
 # PHASE • Quick start
 
-[Back to PHASE](../README.md) · [Download the VPK](https://github.com/RonitSachdev/phase-vita/releases/tag/v0.33-beta)
+[Back to PHASE](../README.md) · [Download the VPK](https://github.com/RonitSachdev/phase-vita/releases/tag/v0.35-beta)
+
+[Rear controls and rhythm retakes](Rear.md) · [Install or create instrument banks](Banks.md)
 
 ## Install
 
-1. Use a homebrew-enabled PlayStation Vita with VitaShell. Choose **PHASE-0.33-beta.vpk** under Assets. The source archives contain repository documents only.
+1. Use a homebrew-enabled PlayStation Vita with VitaShell. Choose **PHASE-0.35-beta.vpk** under Assets. The source archives contain repository documents only.
 2. In VitaShell, connect over USB with your active storage selected. Press **Select** to start USB mode if Select is configured for USB. Copy the VPK to a folder you can find, such as **ux0:VPK/**. Create it if needed.
 3. Eject the volume on your computer, leave USB mode and find the file in VitaShell. Press the confirm button and accept installation. Launch **PHASE Beta**. The title ID is **PHSE01002**.
 4. Connect wired headphones at low volume. Press **Select → Settings → Mic check & gain**. If the meter stays quiet, set **Mic input** to **Vita mic**, then test again. Try **Headset mic** with a compatible headset.
@@ -43,4 +45,4 @@ Wait for **Saved** before leaving. Use **Select → Projects** to create and swi
 
 Close PHASE before copying saves. Back up the entire `ux0:data/PHASE-Public/` directory, including Sessions and settings, and keep the matching VPK. To restore, copy the current folder somewhere safe first, then restore the matching backup with the app closed. Avoid mixing projects from other editions.
 
-[Continue to recording, editing and mixing](Playing.md) · [Illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.33-beta/PHASE-Guide.pdf) · [Credits](Credits.md) · [License](../LICENSE.txt)
+[Continue to recording, editing and mixing](Playing.md) · [Illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.35-beta/PHASE-Guide.pdf) · [Credits](Credits.md) · [License](../LICENSE.txt)

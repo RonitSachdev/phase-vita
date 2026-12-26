@@ -2,6 +2,8 @@
 
 [Installation and first loop](Guide.md) · [Home](../README.md)
 
+[Rear controls and rhythm retakes](Rear.md) · [Install or create instrument banks](Banks.md)
+
 ## Add instruments without losing your take
 
 Choose the destination first. An occupied track receives an overdub. Press **Triangle** on the deck first if you want a separate fader. Open **Instruments** or use **L + Right**.
