@@ -1,4 +1,4 @@
-![PHASE for PS Vita. Five-track looper with a sampler and 28 instruments.](art/phase-vita-b380943ad4b9.png)
+![PHASE for PS Vita. Five-track looper with a sampler and 28 instruments.](art/phase-vita-c80c96bb73c4.png)
 
 # PHASE for PlayStation Vita
 
