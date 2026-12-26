@@ -2,7 +2,7 @@
 
 [Installation and first loop](Guide.md) · [Home](../README.md)
 
-[Rear controls and rhythm retakes](Rear.md) · [Install or create instrument banks](Banks.md)
+[Rear controls and rhythm retakes](Rear.md) · [Make custom drum kits and instruments](Banks.md)
 
 ## Add instruments without losing your take
 
@@ -21,7 +21,7 @@ Tap the small play circle to preview a rhythm and its name to choose it. Compare
 
 ![Guitar pluck presets](../screens/pluck.png)
 
-For percussion, choose **Bass & beats → Drum kit → Use sound**. Under **Kit & pads**, select **Whole kit** or a single pad, audition a tone, then choose **Done**. The 16 choices are the original kit and 15 variations of its eight hits.
+For percussion, choose **Bass & beats → Drum kit → Use sound**. Under **Kit & pads**, select **Whole kit** or a single pad, audition a tone, then choose **Done**. Use **Built-in** for the 16 included kits or **My kits** for your own [drum packs](Banks.md#make-a-drum-kit). A pack that contains only a kick leaves every other pad alone. **Cancel** discards changes. **Reset edits** returns to the sounds you had when you opened the picker.
 
 ![Whole kit and per-pad options](../screens/kit.png)
 

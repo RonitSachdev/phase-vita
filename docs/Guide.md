@@ -1,17 +1,23 @@
 # PHASE • Quick start
 
-[Back to PHASE](../README.md) · [Download the VPK](https://github.com/RonitSachdev/phase-vita/releases/tag/v0.35-beta)
+[Back to PHASE](../README.md) · [Download the VPK](https://github.com/RonitSachdev/phase-vita/releases/tag/v0.36-beta)
 
-[Rear controls and rhythm retakes](Rear.md) · [Install or create instrument banks](Banks.md)
+[Rear controls and rhythm retakes](Rear.md) · [Make custom drum kits and instruments](Banks.md)
 
 ## Install
 
-1. Use a homebrew-enabled PlayStation Vita with VitaShell. Choose **PHASE-0.35-beta.vpk** under Assets. The source archives contain repository documents only.
+If you already use PHASE Beta, wait for **Saved**, close it and back up all of `ux0:data/PHASE-Public/` before updating. Install over your existing copy. Keep the previous VPK and backup together. Projects that use custom drums require version 0.36 or later.
+
+1. Use a homebrew-enabled PlayStation Vita with VitaShell. Choose **PHASE-0.36-beta.vpk** under Assets. The source archives contain repository documents only.
 2. In VitaShell, connect over USB with your active storage selected. Press **Select** to start USB mode if Select is configured for USB. Copy the VPK to a folder you can find, such as **ux0:VPK/**. Create it if needed.
 3. Eject the volume on your computer, leave USB mode and find the file in VitaShell. Press the confirm button and accept installation. Launch **PHASE Beta**. The title ID is **PHSE01002**.
 4. Connect wired headphones at low volume. Press **Select → Settings → Mic check & gain**. If the meter stays quiet, set **Mic input** to **Vita mic**, then test again. Try **Headset mic** with a compatible headset.
 
 ![Microphone input and timing settings](../screens/settings.png)
+
+## Add your own sounds
+
+Download [Bank Maker](https://github.com/RonitSachdev/phase-vita/releases/download/v0.36-beta/PHASE-Bank-Maker.html) and open it in Chrome. Choose **Drum kit** for individual hits or **Instrument** for pitched notes. Copy the resulting .phd or .phb file directly into `ux0:data/PHASE-Public/Banks/` and restart PHASE. The [illustrated pack guide](Banks.md) shows where to find each sound.
 
 ## Your first two tracks
 
@@ -45,4 +51,4 @@ Wait for **Saved** before leaving. Use **Select → Projects** to create and swi
 
 Close PHASE before copying saves. Back up the entire `ux0:data/PHASE-Public/` directory, including Sessions and settings, and keep the matching VPK. To restore, copy the current folder somewhere safe first, then restore the matching backup with the app closed. Avoid mixing projects from other editions.
 
-[Continue to recording, editing and mixing](Playing.md) · [Illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.35-beta/PHASE-Guide.pdf) · [Credits](Credits.md) · [License](../LICENSE.txt)
+[Continue to recording, editing and mixing](Playing.md) · [Illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.36-beta/PHASE-Guide.pdf) · [Credits](Credits.md) · [License](../LICENSE.txt)

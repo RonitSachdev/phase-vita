@@ -4,11 +4,11 @@
 
 PHASE is a five-track audio looper for PS Vita with a sampler and 28 instruments. Record through the Vita mic, overdub a part on the touchscreen, or slice a recording into drum pads. You can edit each take, add effects and export the mix as a WAV. Everything runs offline.
 
-**[Download 0.35 beta for PS Vita](https://github.com/RonitSachdev/phase-vita/releases/download/v0.35-beta/PHASE-0.35-beta.vpk)** · [itch.io](https://poppy45.itch.io/phase-vita) · [Watch the 15-second demo](https://github.com/RonitSachdev/phase-vita/releases/download/v0.35-beta/PHASE-Night-Bus.mp4) · [Get the illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.35-beta/PHASE-Guide.pdf)
+**[Download 0.36 beta for PS Vita](https://github.com/RonitSachdev/phase-vita/releases/download/v0.36-beta/PHASE-0.36-beta.vpk)** · [itch.io](https://poppy45.itch.io/phase-vita) · [Watch the 15-second demo](https://github.com/RonitSachdev/phase-vita/releases/download/v0.36-beta/PHASE-Night-Bus.mp4) · [Get the illustrated guide](https://github.com/RonitSachdev/phase-vita/releases/download/v0.36-beta/PHASE-Guide.pdf)
 
-**New in 0.35** · [Rear touch and retakes](docs/Rear.md) · [Build and install custom instrument banks](docs/Banks.md)
+**New in 0.36** · [Make a drum kit or change a single pad](docs/Banks.md#make-a-drum-kit) · [Custom instruments](docs/Banks.md) · [Rear touch and retakes](docs/Rear.md)
 
-[Install and record](docs/Guide.md) · [Edit and mix](docs/Playing.md) · [Release notes and checksum](https://github.com/RonitSachdev/phase-vita/releases/tag/v0.35-beta) · [Report a problem](https://github.com/RonitSachdev/phase-vita/issues/new)
+[Install and record](docs/Guide.md) · [Edit and mix](docs/Playing.md) · [Release notes and checksum](https://github.com/RonitSachdev/phase-vita/releases/tag/v0.36-beta) · [Report a problem](https://github.com/RonitSachdev/phase-vita/issues/new)
 
 ![Five tracks playing in the Night Bus demo](screens/deck.png)
 
@@ -21,9 +21,16 @@ Play the back of your Vita while you change chords on the front. Turn on **Setti
 | ![Brush, Strokes and Pluck](screens/rear-guitar.png) | ![Take menu with undoable clear and retry options](screens/retake.png) |
 | Brush across the strings at your own speed or tap a stroke. | Hold a chord to set its length. Stop, undo a gesture or retry a pass. |
 
-## Build your own instrument library
+## Make a drum kit or an instrument
 
-Open [Bank Maker](https://github.com/RonitSachdev/phase-vita/releases/download/v0.35-beta/PHASE-Bank-Maker.html) in Chrome, add single-note WAVs and save a .phb. Copy it into `ux0:data/PHASE-Public/Banks/`, then relaunch PHASE and select the instrument by family. [See how to install a pack, map pitches and choose a playing layout.](docs/Banks.md)
+Open [Bank Maker](https://github.com/RonitSachdev/phase-vita/releases/download/v0.36-beta/PHASE-Bank-Maker.html) in Chrome. Choose **Drum kit** for one-shots or **Instrument** for pitched samples. Copy your .phd or .phb files to `ux0:data/PHASE-Public/Banks/`, then restart PHASE.
+
+| My kits | Play |
+| --- | --- |
+| ![Full and partial kits](screens/my-kits.png) | ![Drums from three packs on one loop](screens/my-drums.png) |
+| Choose a full kit, a pair of hats or a single kick. | Play the eight pads or record them with rear touch. |
+
+[How to map WAVs, install packs and keep your sounds with your projects](docs/Banks.md)
 
 ## Make a loop
 

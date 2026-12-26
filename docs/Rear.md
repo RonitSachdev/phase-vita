@@ -46,7 +46,7 @@ Guitar Rhythm records a strum direction or a picked step. Choose **Strokes** for
 
 - **Keys and sampler keys** use sustain and soft pedals. Choose Octaves to shift the front keys. **Bass** uses your chosen fret for root, octave, fifth and dead note.
 - **Strings and winds** use vertical movement for level. In Bend on, slide sideways to bend the pitch. Tap **Pitch lock** on the playing screen to unlock it, or choose **Bend on** in the guide. The live bend is a performance control. The recorded part stores notes and expression targets.
-- **Drums** supports one, two or four pads, touch dynamics and repeats. **Beat** triggers slices. **Trim** adjusts the sample edges.
+- **Drums** supports one, two or four rear pads, touch dynamics and repeats. Choose a [custom kit](Banks.md#make-a-drum-kit) on the front first. In one-pad mode, tap the drum on the front to assign it. Rear hits follow the active pad sounds. **Beat** triggers slices. **Trim** adjusts the sample edges.
 - **Notes** starts in Auto. Select a note on the front. Drag the corresponding rear side to trim its start or end. Slide vertically to change velocity, pinch to resize or slide both fingers to move. Pause for three seconds for fine timing. Circle cancels a rear edit. Flick the right stick down for a one-edit shortcut.
 - **Home** offers momentary mute, solo, repeats, filter, level, dry comparison and a count-in. Punch requires arming an overdub first. **Layers** compares a take alone or without it. **Tempo** accepts at least four taps, then Apply. **Perform** plays through the chord order.
 
